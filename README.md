@@ -47,17 +47,17 @@ Estudante de Engenharia da Computação no ENIAC, interessado em desenvolvimento
 
 ## 📌 Projetos em destaque
 
-### 🩸 BloodConnect
+### 🩸 [BloodConnect](https://github.com/Codemazucahub1/BloodConnect)
 API para gerenciamento integrado de doadores, hemocentros, estoques de sangue e solicitações hospitalares.
 
 Tecnologias: Node.js, Express, MySQL e Insomnia.
 
-### 📱 Study Flow
+### 📱 [Study Flow](https://github.com/Codemazucahub1/app-study-flow-v1)
 Aplicativo criado para organização de estudos e auxiliar na rotina de estudos
 
 Tecnologias: Java, XML e SQLite.
 
-### 💻 FR Turismo
+### 💻 [FR Turismo](https://github.com/Codemazucahub1/Site_Fr_Turismo_1.10)
 Site especializado em viagens turísticas agendadas, com a finalidade de aumentar sua visibilidade no mercado e fortalecer sua presença digital.
 
 Tecnologias: HTML5, CSS3.
