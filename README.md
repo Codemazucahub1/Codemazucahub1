@@ -52,6 +52,11 @@ API para gerenciamento integrado de doadores, hemocentros, estoques de sangue e 
 
 Tecnologias: Node.js, Express, MySQL e Insomnia.
 
+### 👨🏻‍⚕️ [BloodConnect Parte 2 (Site)](https://github.com/Codemazucahub1/Site-BloodConnect)
+Site para gerenciamento e consulta de informações relacionadas à doação de sangue, integrado à API REST do BloodConnect.
+
+Tecnologias: HTML5, CSS3, JavaScript, Bootstrap 5, Node.js, Express, MySQL.
+
 ### 📱 [Study Flow](https://github.com/Codemazucahub1/app-study-flow-v1)
 Aplicativo criado para organização de estudos e auxiliar na rotina de estudos
 
